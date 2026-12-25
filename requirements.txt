@@ -1,10 +1,3 @@
-flask
-flask-cors4.0.1
-pillow10.3.0
-numpy1.26.4
-opencv-python-headless4.9.0.80
-torch2.2.2
-torchvision0.17.2
-basicsr1.4.2
-realesrgan0.3.0
-gunicorn22.0.0
+flask==3.0.3
+flask-cors==4.0.1
+gunicorn==22.0.0
