@@ -1,5 +1,5 @@
 flask
-flask‐cors4.0.1
+flask-cors4.0.1
 pillow10.3.0
 numpy1.26.4
 opencv-python-headless4.9.0.80
